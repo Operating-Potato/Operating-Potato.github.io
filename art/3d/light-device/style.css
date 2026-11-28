@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Abel&display=swap');
+
+html, body {
+    color: white;
+    background-color: black;
+    background: 
+        radial-gradient(ellipse 100% 1000px at top, #213a46, transparent),
+        radial-gradient(ellipse 100% 1500px at bottom, #151720, transparent),
+        black;
+    width:100%;
+    font-family: Abel;
+    font-weight: normal;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+img {
+    border-radius: 5px !important;
+}
+hr {
+    width: 300px;
+}
+br {
+    height: 100px ;
+}
+.wrapper {
+    display:flex;
+    flex-flow: column;
+    width: 100%; height: 100%;
+    max-width: 720px;
+    margin: 5px;
+    /* background-color: darkslategray; */
+}
+.header {
+    width: 100%;
+    text-align: center;
+    height: fit-content;
+    img {
+        margin: 5px;
+        display: block;
+        width: calc(100% - 10px);
+        max-width: 720px;
+        box-sizing: border-box;
+    }
+}
+.grid {
+    display: flex;
+    flex-flow: row;
+    flex-wrap: wrap;
+}
+.grid-item {
+    width: calc(50% - 10px);
+    display: block;
+    margin: 5px;
+
+    img {
+        width: 100%;
+        margin: 0;
+        transition: transform 0.05s;
+    }
+    img:hover {
+        transform: scale(1.025);
+    }
+}
