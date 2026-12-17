@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+html, body {
+    color: rgb(19, 19, 19);
+    background-color: black;
+    background: rgb(239, 231, 206);
+    width:100%;
+    font-family: "Courier Prime";
+    font-weight: normal;
+    display: flex;
+    justify-content: center;
+}
+img {
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+    display:block;
+    border: 2px solid black;
+    
+    
+}
+hr {
+    width: 300px;
+}
+
+.wrapper {
+    display:block;
+    width: 100%; height: 100%;
+    max-width: 720px;
+    margin: 5px;
+    /* background-color: darkslategray; */
+}
+.header {
+    width: 100%;
+    height: fit-content;
+    img {
+        display: block;
+        width: 100%;
+        max-width: 720px;
+        box-sizing: border-box;
+    }
+}
+.grid {
+    display: flex;
+    flex-flow: row;
+    flex-wrap: wrap;
+    width: 100%;
+    padding-right: 5px;
+    box-sizing: border-box;
+}
+.grid-item {
+    width: calc(50% - 10px);
+    margin: 5px;
+
+    img {
+        width: 100%;
+        margin: 0;
+        transition: transform 0.05s;
+    }
+    img:hover {
+        transform: scale(0.99);
+        box-shadow: 1px 1px 5px black;
+    }
+}
+#overview .grid-item {
+        width: calc(calc(100% / 3) - 10px);
+
+}
